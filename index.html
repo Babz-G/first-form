@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css"
+  </head>
+  <body>
+    <form>
+      <div class="form-container">
+        <div class="heading">
+          <h1>Welcome to the AnnieCannons community!</h1>
+          <h3>Please enjoy this forms exercise!</h3>
+        </div>
+
+        <label for="name">Name:</label>
+        <input
+          type="text"
+          id="name"
+          name="yourName"
+          placeholder="Jane Doe"
+          required
+        />
+
+        <label for="mail">Email:</label>
+        <input
+          type="email"
+          id="mail"
+          name="user_email"
+          placeholder="name@example.com"
+          required
+        />
+
+        <label for="phone">Phone Number:</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+          placeholder="555-555-5555"
+          required
+        />
+
+        <label for="excited-about"
+          >What are you most excited about learning?</label
+        >
+        <textarea
+          id="excited-about"
+          name="excited-about"
+          maxlength="200"
+        ></textarea>
+
+        <label for="option"
+          >Please select <i>one</i> course option below:</label
+        >
+        <select id="option" name="option" required>
+          <option value="">--Choose A Course--</option>
+          <option value="HTML">HTML</option>
+          <option value="CSS">CSS</option>
+          <option value="Javascript">Javascript</option>
+          <option value="React">React</option>
+        </select>
+
+        <fieldset>
+          <legend>Please select your preferred contact method:</legend>
+          <div>
+            <input type="radio" id="email" name="radio" value="email" />
+            <label for="email">Email</label>
+
+            <input type="radio" id="phone" name="radio" value="phone" />
+            <label for="phone">Phone</label>
+
+            <input type="radio" id="snailMail" name="radio" value="snailMail" />
+            <label for="snailMail">Snail Mail</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Any Questions?</legend>
+          <div>
+            <input type="radio" id="yes" name="questions" value="yes" />
+            <label for="yes">Yes</label>
+          </div>
+          <div>
+            <input type="radio" id="no" name="questions" value="no" />
+            <label for="no">No</label>
+          </div>
+          <div>
+            <input type="radio" id="na" name="questions" value="N/A" />
+            <label for="na">N/A</label>
+          </div>
+        </fieldset>
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+    <script src="js/script.js"></script>
+  </body>
+</html>
